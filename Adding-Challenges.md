@@ -1,3 +1,5 @@
+Support for adding challenges from other mods was designed to be as easy as possible. If you run into any problems or bugs, please submit an issue!
+
 ## Challenges File
 
 Create a file with one or more challenges with the following format
