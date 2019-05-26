@@ -1,1 +1,1 @@
-Welcome to the ChallengeTheSpire wiki!
+Support for adding challenges from other mods was designed to be as easy as possible. If you run into any problems or bugs, please submit an issue!
