@@ -36,6 +36,8 @@ public static boolean isCustomModActive(String ID) {
 }
 ```
 
+> Mods should not need to check if Challenge the Spire is running (using `Loader.isModLoaded(String ID)`) since challenges are simply custom mods
+
 ### Example
 ```java
 public void receivePostCreateStartingRelics(AbstractPlayer.PlayerClass playerClass, ArrayList<String> relics) {
