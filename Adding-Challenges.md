@@ -59,3 +59,7 @@ public void receivePostCreateStartingRelics(AbstractPlayer.PlayerClass playerCla
 Challenges are currently only supported in English and Simplified Chinese. This is due to Challenge the Spire currently only supporting English and Simplified Chinese. If you would like your challenges to be supported in more languages, please consider translating Challenge the Spire into the language you would like to support (there aren't that many strings to translate)!
 
 Challenges will only be loaded in the language which is being played. For example, if the game is being played in Simplified Chinese (ZHS) but your challenges are only localized in English (located under `localization/eng`), your challenges will not be loaded. This is so the Challenge Mode screen only has one language on it.
+
+## Example Mod
+
+To see a working example mod, check out [the Default Challenge Example](https://github.com/Gremious/StS-DefaultModBase/tree/example/ChallengeTheSpire)
