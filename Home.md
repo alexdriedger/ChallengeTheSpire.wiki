@@ -1,1 +1,3 @@
 Support for adding challenges from other mods was designed to be as easy as possible. If you run into any problems or bugs, please submit an issue!
+
+Check out the guide for [Adding Challenges](https://github.com/alexdriedger/ChallengeTheSpire/wiki/Adding-Challenges) to get started. To see an example mod that added challenges, checkout [theDefault Challenge example](https://github.com/Gremious/StS-DefaultModBase/tree/example/ChallengeTheSpire)
