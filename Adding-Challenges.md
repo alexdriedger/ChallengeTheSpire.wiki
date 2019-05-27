@@ -36,7 +36,7 @@ public static boolean isCustomModActive(String ID) {
 }
 ```
 
-> Mods should not need to check if Challenge the Spire is running (using `Loader.isModLoaded(String ID)`) since challenges are simply custom mods
+> Mods should not need to check if Challenge the Spire is running (using `Loader.isModLoaded(String ID)`) since challenges are simply `CustomMod`s
 
 ### Example
 ```java
